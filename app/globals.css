@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  /* ==========================
+     Brand Colors
+  ========================== */
+
+  --color-primary: #4A1D6D;         /* Imperial Plum */
+  --color-primary-dark: #2D0F45;
+  --color-primary-light: #7A3FB0;
+
+  --color-accent: #B784F5;
+
+  /* ==========================
+     Luxury Gold
+  ========================== */
+
+  --color-gold: #C9A227;
+  --color-gold-dark: #A67C00;
+  --color-gold-light: #F4E5A3;
+
+  /* ==========================
+     Backgrounds
+  ========================== */
+
+  --color-bg: #FBFAF7;              /* Warm Ivory */
+  --color-section: #FFFFFF;
+  --color-card: #FFFFFF;
+
+  /* ==========================
+     Borders
+  ========================== */
+
+  --color-border: #EEE8DD;
+
+  /* ==========================
+     Typography
+  ========================== */
+
+  --color-text: #1F1A24;
+  --color-subtext: #756C7D;
+
+  /* ==========================
+     Status
+  ========================== */
+
+  --color-success: #198754;
+  --color-danger: #DC3545;
+  --color-warning: #D4A017;
+
+  /* ==========================
+     Gradients
+  ========================== */
+
+  --gradient-brand:
+      linear-gradient(
+          135deg,
+          #2D0F45 0%,
+          #4A1D6D 45%,
+          #7A3FB0 100%
+      );
+
+  --gradient-gold:
+      linear-gradient(
+          135deg,
+          #A67C00 0%,
+          #C9A227 45%,
+          #F4E5A3 100%
+      );
+
+  --gradient-luxury:
+      linear-gradient(
+          135deg,
+          #2D0F45 0%,
+          #4A1D6D 40%,
+          #C9A227 100%
+      );
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-primary-light: var(--color-primary-light);
+  --color-accent: var(--color-accent);
+  --color-gold: var(--color-gold);
+  --color-bg: var(--color-bg);
+  --color-card: var(--color-card);
+  --color-border: var(--color-border);
+  --color-text: var(--color-text);
+  --color-subtext: var(--color-subtext);
+  --color-danger: var(--color-danger);
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --font-sans: var(--font-inter);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8d3ea;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+.bg-brand-gradient {
+  background-image: var(--gradient-brand);
+}
+
+.bg-gold-gradient {
+  background-image: var(--gradient-gold);
+}
+
+.text-gradient {
+  background-image: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gold-gradient {
+  background-image: var(--gradient-gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hero-pagination .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+.hero-pagination .swiper-pagination-bullet-active {
+  width: 22px;
+  border-radius: 999px;
+  background: #ffffff;
+}
+
+.cat-swiper .swiper-slide {
+  width: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
