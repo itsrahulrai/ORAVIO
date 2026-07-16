@@ -23,12 +23,6 @@ const cards = [
     image:
       "https://images.unsplash.com/photo-1631679706909-1844bbd07221?q=80&w=500&auto=format&fit=crop",
   },
-  {
-    title: "Beauty Store",
-    subtitle: "Glow Up Daily",
-    image:
-      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=500&auto=format&fit=crop",
-  },
 ];
 
 export function CategoryPromotionGrid() {
@@ -41,16 +35,16 @@ export function CategoryPromotionGrid() {
           viewport={{ once: true }}
           className="md:col-span-2 relative overflow-hidden rounded-2xl bg-brand-gradient p-6 sm:p-8 flex flex-col justify-center text-white min-h-[220px]"
         >
-          <span className="inline-block w-fit rounded-full bg-white/15 px-3 py-1 text-xs font-bold mb-3">
+          <span className="inline-block w-fit rounded-md bg-white/15 px-3 py-1 text-xs font-bold mb-3">
             Limited Time Offer
           </span>
           <h3 className="text-2xl sm:text-3xl font-extrabold leading-tight whitespace-pre-line">
             {cards[0].title}
           </h3>
           <p className="text-white/80 text-sm mt-1">{cards[0].subtitle}</p>
-          <Button variant="secondary" className="mt-5 w-fit">
-            Shop Now
-          </Button>
+        <Button variant="outline" className="mt-5 w-fit">
+          Shop Now
+        </Button>
           <motion.div
             animate={{ rotate: [0, 8, 0] }}
             transition={{ duration: 5, repeat: Infinity }}

@@ -22,16 +22,6 @@ export function TopBar() {
           <a href="#" className="flex items-center gap-1.5 hover:text-white">
             <MapPin className="h-3.5 w-3.5" /> Track Order
           </a>
-          <select className="bg-transparent hover:text-white cursor-pointer outline-none">
-            <option className="text-black">English</option>
-            <option className="text-black">Hindi</option>
-            <option className="text-black">Arabic</option>
-          </select>
-          <select className="bg-transparent hover:text-white cursor-pointer outline-none">
-            <option className="text-black">USD</option>
-            <option className="text-black">INR</option>
-            <option className="text-black">EUR</option>
-          </select>
         </div>
       </div>
     </div>

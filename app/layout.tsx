@@ -12,11 +12,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://novara-marketplace.example.com"),
   title: {
-    default: "Novara — Premium Multi-Vendor Marketplace",
-    template: "%s | Novara",
+    default: "ORAVIO  — Premium Multi-Vendor Marketplace",
+    template: "%s | ORAVIO ",
   },
   description:
-    "Shop thousands of verified vendors on Novara. Premium fashion, electronics, home & living, beauty, and more with fast delivery and secure payments.",
+    "Shop thousands of verified vendors on ORAVIO . Premium fashion, electronics, home & living, beauty, and more with fast delivery and secure payments.",
   keywords: [
     "marketplace",
     "ecommerce",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
     "electronics",
   ],
   openGraph: {
-    title: "Novara — Premium Multi-Vendor Marketplace",
+    title: "ORAVIO  — Premium Multi-Vendor Marketplace",
     description:
-      "Shop thousands of verified vendors on Novara with fast delivery and secure payments.",
+      "Shop thousands of verified vendors on ORAVIO  with fast delivery and secure payments.",
     url: "https://novara-marketplace.example.com",
     siteName: "Shop",
     type: "website",

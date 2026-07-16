@@ -29,7 +29,7 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 bg-[#fefeff] border-b border-[var(--color-border)]">
+    <header className="sticky top-0 z-50 bg-[#fefeff] border-b border-[var(--color-border)] shadow-sm">
       <TopBar />
 
       <div className="mx-auto max-w-[1440px] px-4 lg:px-8 py-2.5">
@@ -50,12 +50,12 @@ export function Header() {
               width={320}
               height={90}
               priority
-              className="h-12 lg:h-14 w-auto object-contain"
+              className="h-20 lg:h-20 w-auto object-contain"
             />
           </Link>
 
           <form action="/shop" className="hidden lg:flex flex-1 justify-center">
-            <div className="flex w-full max-w-2xl items-center rounded-full border border-[var(--color-border)] bg-[var(--color-bg)] overflow-hidden transition-all duration-200 focus-within:border-[var(--color-primary)]/60 focus-within:ring-4 focus-within:ring-[var(--color-primary)]/10">
+            <div className="flex w-full max-w-2xl items-center rounded-md border border-[var(--color-border)] bg-[var(--color-bg)] overflow-hidden transition-all duration-200 focus-within:border-[var(--color-primary)]/60 focus-within:ring-4 focus-within:ring-[var(--color-primary)]/10">
               <input
                 type="text"
                 name="q"
@@ -65,7 +65,7 @@ export function Header() {
               <button
                 type="submit"
                 aria-label="Search"
-                className="m-1 flex items-center gap-1.5 rounded-full bg-brand-gradient px-5 py-2 text-sm font-semibold text-white transition-transform hover:scale-[1.03] active:scale-95"
+                className="m-1 flex items-center gap-1.5 rounded-md bg-brand-gradient px-5 py-2 text-sm font-semibold text-white transition-transform hover:scale-[1.03] active:scale-95"
               >
                 <Search className="h-4 w-4" />
                 Search
@@ -80,7 +80,9 @@ export function Header() {
             >
               <User className="h-5 w-5" />
               <span className="flex flex-col leading-tight text-xs">
-                <span className="text-[var(--color-subtext)]">Hello, Sign in</span>
+                <span className="text-[var(--color-subtext)]">
+                  Hello, Sign in
+                </span>
                 <span className="flex items-center gap-0.5 font-bold">
                   Account <ChevronDown className="h-3 w-3" />
                 </span>
@@ -88,7 +90,10 @@ export function Header() {
             </Link>
             <User className="sm:hidden h-6 w-6 text-[var(--color-text)]" />
 
-            <Link href="/wishlist" className="relative flex items-center gap-1.5 text-[var(--color-text)]">
+            <Link
+              href="/wishlist"
+              className="relative flex items-center gap-1.5 text-[var(--color-text)]"
+            >
               <span className="relative">
                 <Heart className="h-5 w-5" />
                 {wishlistCount > 0 && (
@@ -97,7 +102,9 @@ export function Header() {
                   </span>
                 )}
               </span>
-              <span className="hidden md:block text-sm font-semibold">Wishlist</span>
+              <span className="hidden md:block text-sm font-semibold">
+                Wishlist
+              </span>
             </Link>
 
             <Link href="/cart" className="relative flex items-center gap-1.5">
@@ -110,7 +117,9 @@ export function Header() {
                 )}
               </span>
               <span className="hidden sm:block text-xs">
-                <span className="block text-[var(--color-subtext)]">My Cart</span>
+                <span className="block text-[var(--color-subtext)]">
+                  My Cart
+                </span>
                 <span className="font-bold text-[var(--color-text)]">
                   {formatPrice(cartTotal)}
                 </span>
@@ -120,21 +129,6 @@ export function Header() {
         </div>
 
         {/* Mobile search */}
-        <form action="/shop" className="lg:hidden mt-2 flex items-center rounded-full border border-[var(--color-border)] bg-[var(--color-bg)] overflow-hidden">
-          <input
-            type="text"
-            name="q"
-            placeholder="Search products, brands..."
-            className="flex-1 bg-transparent px-4 py-2 text-sm outline-none placeholder:text-[var(--color-subtext)]"
-          />
-          <button
-            type="submit"
-            aria-label="Search"
-            className="m-1 flex items-center justify-center rounded-full bg-brand-gradient px-4 py-2 text-white"
-          >
-            <Search className="h-4 w-4" />
-          </button>
-        </form>
 
         {/* Nav row: All Categories + links */}
         <nav
@@ -143,10 +137,12 @@ export function Header() {
         >
           <button
             onMouseEnter={() => setMegaOpen(true)}
-            className="flex items-center gap-1.5 rounded-full bg-brand-gradient px-4 py-2 text-white shrink-0"
+            className="flex items-center gap-1.5 rounded-md bg-brand-gradient px-4 py-2 text-white shrink-0"
           >
             <LayoutGrid className="h-4 w-4" /> All Categories
-            <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-300 ${megaOpen ? "rotate-180" : ""}`} />
+            <ChevronDown
+              className={`h-3.5 w-3.5 transition-transform duration-300 ${megaOpen ? "rotate-180" : ""}`}
+            />
           </button>
 
           <span className="h-4 w-px bg-[var(--color-border)]" />
@@ -154,9 +150,10 @@ export function Header() {
           <div className="flex items-center gap-5">
             {navLinks.map((link) => {
               const active = pathname === link.href;
+
               return (
                 <Link
-                  key={link.href}
+                  key={link.id}
                   href={link.href}
                   className={`relative flex items-center gap-1 pb-0.5 transition-colors ${
                     active
@@ -165,11 +162,13 @@ export function Header() {
                   }`}
                 >
                   {link.label}
+
                   {link.badge && (
                     <span className="rounded-full bg-[var(--color-danger)] px-1.5 py-0.5 text-[9px] font-bold text-white">
                       {link.badge}
                     </span>
                   )}
+
                   {active && (
                     <span className="absolute -bottom-0.5 left-0 right-0 h-0.5 rounded-full bg-[var(--color-primary)]" />
                   )}

@@ -50,14 +50,14 @@ export function HeroSlider() {
         </Swiper>
 
         {/* Previous */}
-        <button className="hero-prev absolute left-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 shadow-lg hover:bg-white">
+        {/* <button className="hero-prev absolute left-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 shadow-lg hover:bg-white">
           <ChevronLeft className="h-5 w-5" />
-        </button>
+        </button> */}
 
         {/* Next */}
-        <button className="hero-next absolute right-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 shadow-lg hover:bg-white">
+        {/* <button className="hero-next absolute right-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 shadow-lg hover:bg-white">
           <ChevronRight className="h-5 w-5" />
-        </button>
+        </button> */}
 
         {/* Pagination */}
         <div className="hero-pagination absolute bottom-4 left-1/2 z-20 flex -translate-x-1/2 gap-2" />

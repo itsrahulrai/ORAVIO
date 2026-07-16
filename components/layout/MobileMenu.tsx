@@ -34,7 +34,7 @@ export function MobileMenu({
               <div className="pointer-events-none absolute -top-10 -right-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
               <div className="relative flex items-center justify-between">
                 <span className="text-2xl font-extrabold text-white tracking-tight">
-                  Novara
+                  ORAVIO
                 </span>
                 <button
                   onClick={onClose}

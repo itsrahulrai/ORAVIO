@@ -119,7 +119,7 @@ export function Footer() {
 
       <div className="mx-auto max-w-[1440px] px-4 lg:px-8 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-x-8 gap-y-2 lg:gap-y-0">
         <div className="col-span-1 sm:col-span-2 lg:col-span-2 pb-4 sm:pb-0">
-          <span className="text-2xl font-extrabold text-white">Novara</span>
+          <span className="text-2xl font-extrabold text-white"> ORAVIO</span>
           <p className="mt-3 text-sm max-w-xs">
             A premium multi-vendor marketplace — thousands of verified sellers, one seamless checkout.
           </p>
@@ -168,7 +168,7 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-[1440px] px-4 lg:px-8 py-5 flex flex-wrap items-center justify-between gap-3 text-xs">
-          <span>© 2026 Novara. All Rights Reserved.</span>
+          <span>© 2026 ORAVIO. All Rights Reserved.</span>
           <div className="flex items-center gap-4">
             <Link href="#" className="hover:text-white">Privacy Policy</Link>
             <Link href="#" className="hover:text-white">Terms & Conditions</Link>

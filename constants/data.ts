@@ -450,10 +450,10 @@ export const products: Product[] = [
     brand: "Philips",
     vendor: "TechHub Official Store",
     images: [
-      "https://images.unsplash.com/photo-1550985543-49e97fef8236?q=80&w=900&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?auto=format&fit=crop&w=900&q=80",
     ],
     image:
-      "https://images.unsplash.com/photo-1550985543-49e97fef8236?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?auto=format&fit=crop&w=600&q=80",
     price: 19,
     oldPrice: 29,
     discount: 15,
@@ -496,33 +496,33 @@ export const products: Product[] = [
     ],
     stock: 25,
   },
-  {
-    id: "mp-4",
-    slug: "portable-charger",
-    title: "Portable Charger",
-    category: "Electronics",
-    categorySlug: "electronics",
-    brand: "Samsung",
-    vendor: "TechHub Official Store",
-    images: [
-      "https://images.unsplash.com/photo-1609592424858-3a758929a2c0?q=80&w=900&auto=format&fit=crop",
-    ],
-    image:
-      "https://images.unsplash.com/photo-1609592424858-3a758929a2c0?q=80&w=600&auto=format&fit=crop",
-    price: 29,
-    oldPrice: 38,
-    discount: 25,
-    rating: 4.6,
-    reviews: 21,
-    reviewsList: sampleReviews("This charger"),
-    description:
-      "20,000mAh capacity with dual USB-C fast charging — enough to fully charge a phone four times over.",
-    specs: [
-      { label: "Capacity", value: "20,000mAh" },
-      { label: "Output", value: "USB-C PD 20W" },
-    ],
-    stock: 55,
-  },
+ {
+  id: "mp-4",
+  slug: "wireless-earbuds",
+  title: "Wireless Earbuds",
+  category: "Electronics",
+  categorySlug: "electronics",
+  brand: "Samsung",
+  vendor: "TechHub Official Store",
+  images: [
+    "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=80",
+  ],
+  image:
+    "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=80",
+  price: 79,
+  oldPrice: 99,
+  discount: 20,
+  rating: 4.8,
+  reviews: 152,
+  reviewsList: sampleReviews("These earbuds"),
+  description:
+    "Premium wireless earbuds with active noise cancellation, crystal-clear calls, and up to 30 hours of battery life.",
+  specs: [
+    { label: "Battery", value: "30 Hours" },
+    { label: "Connectivity", value: "Bluetooth 5.3" },
+  ],
+  stock: 40,
+},
   {
     id: "mp-5",
     slug: "dslr-camera",
@@ -551,33 +551,33 @@ export const products: Product[] = [
     ],
     stock: 8,
   },
-  {
-    id: "mp-6",
-    slug: "electric-kettle",
-    title: "Electric Kettle",
-    category: "Home & Living",
-    categorySlug: "home",
-    brand: "Bosch",
-    vendor: "Nordic Nest",
-    images: [
-      "https://images.unsplash.com/photo-1594213487200-e120425b8f24?q=80&w=900&auto=format&fit=crop",
-    ],
-    image:
-      "https://images.unsplash.com/photo-1594213487200-e120425b8f24?q=80&w=600&auto=format&fit=crop",
-    price: 24,
-    oldPrice: 29,
-    discount: 10,
-    rating: 4.4,
-    reviews: 12,
-    reviewsList: sampleReviews("This kettle"),
-    description:
-      "1.7L capacity, boils in 3 minutes flat, with auto shut-off and a concealed heating element for easy cleaning.",
-    specs: [
-      { label: "Capacity", value: "1.7L" },
-      { label: "Power", value: "1850W" },
-    ],
-    stock: 35,
-  },
+ {
+  id: "mp-6",
+  slug: "electric-kettle",
+  title: "Electric Kettle",
+  category: "Home & Living",
+  categorySlug: "home",
+  brand: "Bosch",
+  vendor: "Nordic Nest",
+  images: [
+    "https://images.pexels.com/photos/5824519/pexels-photo-5824519.jpeg?auto=compress&cs=tinysrgb&w=900",
+  ],
+  image:
+    "https://images.pexels.com/photos/5824519/pexels-photo-5824519.jpeg?auto=compress&cs=tinysrgb&w=600",
+  price: 24,
+  oldPrice: 29,
+  discount: 10,
+  rating: 4.4,
+  reviews: 12,
+  reviewsList: sampleReviews("This kettle"),
+  description:
+    "1.7L capacity, boils in 3 minutes flat, with auto shut-off and a concealed heating element for easy cleaning.",
+  specs: [
+    { label: "Capacity", value: "1.7L" },
+    { label: "Power", value: "1850W" },
+  ],
+  stock: 35,
+}
 ];
 
 export const flashDeals: Product[] = products.filter((p) => p.id.startsWith("fd-"));
@@ -646,16 +646,15 @@ export const brands: Brand[] = [
   { id: "bosch", name: "Bosch", logo: "Bosch" },
   { id: "apple", name: "Apple", logo: "Apple" },
 ];
-
 export const navLinks = [
-  { label: "Home", href: "/" },
-  { label: "Shop", href: "/shop" },
-  { label: "Deals", href: "/shop?sort=deals", badge: "Hot" },
-  { label: "New Arrivals", href: "/shop?sort=new" },
-  { label: "Top Selling", href: "/shop?sort=top" },
-  { label: "Brands", href: "/shop" },
-  { label: "Blog", href: "/blog" },
-  { label: "Contact", href: "/shop" },
+  { id: "home", label: "Home", href: "/" },
+  { id: "shop", label: "Shop", href: "/shop" },
+  { id: "deals", label: "Deals", href: "/shop?sort=deals", badge: "Hot" },
+  { id: "new", label: "New Arrivals", href: "/shop?sort=new" },
+  { id: "top", label: "Top Selling", href: "/shop?sort=top" },
+  { id: "brands", label: "Brands", href: "/brands" },
+  { id: "blog", label: "Blog", href: "/blog" },
+  { id: "contact", label: "Contact", href: "/contact" },
 ];
 
 export const coupons: Coupon[] = [

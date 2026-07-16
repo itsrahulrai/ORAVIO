@@ -27,23 +27,26 @@ export function CountdownTimer({ hours = 50 }: { hours?: number }) {
     ["Sec", time.seconds],
   ];
 
-  return (
-    <div className="flex items-center gap-1.5" aria-label="Deal ends in">
-      {units.map(([label, value], i) => (
-        <div key={label} className="flex items-center gap-1.5">
-          <div className="flex flex-col items-center rounded-lg bg-[var(--color-text)] text-white px-2 py-1 min-w-[38px]">
-            <span className="text-sm font-bold tabular-nums leading-none">
-              {String(value).padStart(2, "0")}
-            </span>
-            <span className="text-[9px] uppercase text-white/60 mt-0.5">
-              {label}
-            </span>
-          </div>
-          {i < units.length - 1 && (
-            <span className="text-[var(--color-subtext)] font-bold">:</span>
-          )}
+return (
+  <div className="flex items-center gap-2" aria-label="Deal ends in">
+    {units.map(([label, value], i) => (
+      <div key={label} className="flex items-center gap-2">
+        <div className="flex min-w-[48px] flex-col items-center rounded-lg bg-[var(--color-text)] px-3 py-2 text-white">
+          <span className="text-base font-bold tabular-nums leading-none">
+            {String(value).padStart(2, "0")}
+          </span>
+          <span className="mt-1 text-[9px] uppercase tracking-wider text-white/60">
+            {label}
+          </span>
         </div>
-      ))}
-    </div>
-  );
+
+        {i < units.length - 1 && (
+          <span className="text-[var(--color-subtext)] text-lg font-bold">
+            :
+          </span>
+        )}
+      </div>
+    ))}
+  </div>
+);
 }
